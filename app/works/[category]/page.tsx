@@ -32,7 +32,7 @@ export default async function CategoryPage({ params }: PageProps) {
   }
 
   return (
-    <div className="relative w-full min-h-screen flex flex-col bg-white dark:bg-black transition-colors duration-300">
+    <div className="relative w-full min-h-screen flex flex-col bg-transparent transition-colors duration-300">
       {/* Persistent Infinite Grid Background */}
       <TheInfiniteGrid monochrome={true} fixedBackground={true} />
 

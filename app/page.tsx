@@ -66,7 +66,7 @@ export default function HomePage() {
   }, []);
 
   return (
-    <div className="relative w-full min-h-screen flex flex-col bg-white dark:bg-black transition-colors duration-300">
+    <div className="relative w-full min-h-screen flex flex-col bg-transparent transition-colors duration-300">
       {/* Persistent Infinite Grid Background with 50% opacity hover mesh and cursor spotlight */}
       <TheInfiniteGrid monochrome={true} fixedBackground={true} />
 

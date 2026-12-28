@@ -5,6 +5,8 @@ import { ThemeProvider } from "@/components/theme-provider";
 import { Navbar } from "@/components/navbar";
 import { CursorFollower } from "@/components/cursor-follower";
 import { ScrollRestoration } from "@/components/scroll-restoration";
+import { BackgroundVideo } from "@/components/background-video";
+import { BACKGROUND_VIDEOS } from "@/lib/background-videos";
 import { Analytics } from "@vercel/analytics/react";
 
 const geistSans = Geist({
@@ -98,13 +100,14 @@ export default function RootLayout({
           rel="stylesheet"
         />
       </head>
-      <body className="min-h-full flex flex-col font-sans bg-background text-foreground transition-colors duration-300">
+      <body className="relative isolate min-h-full flex flex-col font-sans bg-background text-foreground transition-colors duration-300">
         <ThemeProvider
           attribute="class"
           defaultTheme="dark"
           enableSystem={false}
           disableTransitionOnChange={false}
         >
+          <BackgroundVideo videos={BACKGROUND_VIDEOS} />
           <ScrollRestoration />
           <CursorFollower />
           <Navbar />

@@ -174,7 +174,7 @@ function PublicationGallery({
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
       transition={{ duration: 0.22 }}
-      className="fixed inset-0 z-[100] flex items-center justify-center bg-black/94 dark:bg-black/96 backdrop-blur-md select-none overflow-hidden"
+      className="fixed inset-0 z-[100] flex items-center justify-center bg-black/72 dark:bg-black/72 backdrop-blur-md select-none overflow-hidden"
       onClick={onClose}
     >
       {/* Minimal Floating Pure 'X' Close Button - Turns Red on Hover */}
@@ -450,7 +450,7 @@ export function CategoryView({ category, allCategories }: CategoryViewProps) {
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               transition={{ duration: 0.2 }}
-              className="fixed inset-0 z-[100] flex items-center justify-center p-3 sm:p-5 md:p-8 bg-black/92 dark:bg-black/95 backdrop-blur-md cursor-zoom-out select-none"
+              className="fixed inset-0 z-[100] flex items-center justify-center p-3 sm:p-5 md:p-8 bg-black/72 dark:bg-black/72 backdrop-blur-md cursor-zoom-out select-none"
               onClick={() => setSelectedProject(null)}
             >
               {/* Minimal Floating Pure 'X' Close Button */}
@@ -498,7 +498,7 @@ export function CategoryView({ category, allCategories }: CategoryViewProps) {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.22 }}
-            className="fixed inset-0 z-[100] flex items-center justify-center p-3 sm:p-5 md:p-8 bg-black/80 dark:bg-black/85 backdrop-blur-md"
+            className="fixed inset-0 z-[100] flex items-center justify-center p-3 sm:p-5 md:p-8 bg-black/68 dark:bg-black/68 backdrop-blur-md"
             onClick={() => setSelectedProject(null)}
           >
             {selectedProject.fullScreenshotUrl ? (

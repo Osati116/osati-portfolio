@@ -2,6 +2,7 @@
 
 import * as React from "react";
 import Link from "next/link";
+import { usePathname, useRouter } from "next/navigation";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { OsatiLogo } from "@/components/logo";
 import { Menu, X } from "lucide-react";
@@ -15,6 +16,8 @@ const NAV_ITEMS = [
 ];
 
 export function Navbar() {
+  const pathname = usePathname();
+  const router = useRouter();
   const [activeSection, setActiveSection] = React.useState<string>("home");
   const [mobileMenuOpen, setMobileMenuOpen] = React.useState(false);
 
@@ -52,9 +55,13 @@ export function Navbar() {
           // Ignore
         }
       }
+      setActiveSection("home");
+      if (pathname !== "/") {
+        router.push("/");
+        return;
+      }
       window.scrollTo({ top: 0, behavior: "smooth" });
       window.history.replaceState(null, "", "/");
-      setActiveSection("home");
       return;
     }
     const el = document.getElementById(sectionId);
@@ -72,13 +79,17 @@ export function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-3">
         <nav className="relative flex items-center justify-between px-5 py-3 rounded-2xl bg-white/70 dark:bg-black/70 backdrop-blur-md border-0 shadow-none">
           {/* Adaptive Vector SVG Wordmark Logo (scaled to 75%) */}
-          <button 
-            onClick={() => scrollTo("home")}
+          <Link
+            href="/"
+            onClick={(e) => {
+              e.preventDefault();
+              scrollTo("home");
+            }}
             className="flex items-center group transition-transform active:scale-95 cursor-pointer"
             aria-label="Osati Portfolio Home"
           >
             <OsatiLogo className="h-6 sm:h-[27px] w-auto group-hover:opacity-75" />
-          </button>
+          </Link>
 
           {/* Desktop Navigation Links with real-time ScrollSpy highlighting (no surrounding rectangles) */}
           <div className="hidden md:flex items-center gap-1 sm:gap-2">

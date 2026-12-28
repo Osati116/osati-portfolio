@@ -81,7 +81,7 @@ export const TheInfiniteGrid = ({
       onMouseMove={handleMouseMove}
       className={cn(
         fixedBackground
-          ? "fixed inset-0 z-0 pointer-events-none overflow-hidden bg-white dark:bg-black transition-colors duration-300"
+          ? "fixed inset-0 z-0 pointer-events-none overflow-hidden bg-transparent transition-colors duration-300"
           : "relative w-full min-h-screen flex flex-col justify-center overflow-hidden bg-white dark:bg-black transition-colors duration-300",
         className
       )}
