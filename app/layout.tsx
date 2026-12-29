@@ -30,7 +30,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://osati-portfolio.vercel.app"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://www.osati.art"),
   title: {
     default: "Osati | Portfolio & Creative Works",
     template: "%s | Osati",
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://osati-portfolio.vercel.app",
+    url: "https://www.osati.art",
     siteName: "Osati Portfolio",
     title: "Osati | Portfolio & Creative Works",
     description: "Personal portfolio, design works, and creative stack of Osahumhen Timothy Iyamah — Creative Director & Brand Strategist.",

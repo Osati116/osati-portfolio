@@ -2,7 +2,7 @@ import { MetadataRoute } from "next";
 import { PORTFOLIO_CATEGORIES } from "@/lib/portfolio-data";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://osati-portfolio.vercel.app";
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.osati.art";
 
   const staticPages = [
     "",
