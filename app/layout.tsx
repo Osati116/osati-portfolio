@@ -32,10 +32,13 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://www.osati.art"),
   title: {
-    default: "Osati | Portfolio & Creative Works",
+    default: "Osati | Brand, Web Designer & Illustrator",
     template: "%s | Osati",
   },
-  description: "Personal portfolio, design works, and creative stack of Osahumhen Timothy Iyamah — Creative Director & Brand Strategist.",
+  description: "Personal portfolio, design works, and creative stack of Osahumhen Timothy Iyamah, a multidisciplinary designer. I specialize in brand identity, web design, UI/UX, motion graphics, illustration and publication design.",
+  alternates: {
+    canonical: "https://www.osati.art",
+  },
   keywords: [
     "Osati",
     "Osahumhen Timothy Iyamah",
@@ -52,8 +55,8 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://www.osati.art",
     siteName: "Osati Portfolio",
-    title: "Osati | Portfolio & Creative Works",
-    description: "Personal portfolio, design works, and creative stack of Osahumhen Timothy Iyamah — Creative Director & Brand Strategist.",
+    title: "Osati | Brand, Web Designer & Illustrator",
+    description: "Personal portfolio, design works, and creative stack of Osahumhen Timothy Iyamah, a multidisciplinary designer. I specialize in brand identity, web design, UI/UX, motion graphics, illustration and publication design.",
     images: [
       {
         url: "/portrait.jpg",
@@ -65,8 +68,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Osati | Portfolio & Creative Works",
-    description: "Personal portfolio, design works, and creative stack of Osahumhen Timothy Iyamah.",
+    title: "Osati | Brand, Web Designer & Illustrator",
+    description: "Personal portfolio, design works, and creative stack of Osahumhen Timothy Iyamah, a multidisciplinary designer. I specialize in brand identity, web design, UI/UX, motion graphics, illustration and publication design.",
     creator: "@osati116",
     images: ["/portrait.jpg"],
   },
